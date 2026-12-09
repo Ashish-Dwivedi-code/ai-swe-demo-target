@@ -30,6 +30,12 @@ p {
     font-size: 16px;
 }
 
+.custom-message {
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
 .email-button {
     display: inline-block;
     background-color: #007bff;
