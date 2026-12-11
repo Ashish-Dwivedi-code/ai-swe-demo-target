@@ -3,30 +3,156 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Email Us & Registration</title>
+    <title>Ashish Dwivedi - Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <div class="email-container">
-        <h1>Get in Touch</h1>
-        <p class="custom-message">i am ashish dwivedi</p>
-        <p>If you have any questions or feedback, feel free to drop us an email.</p>
-        <a href="mailto:contact@example.com" class="email-button">Send Email</a>
-        
-        <div class="registration-section">
-            <h2>Register</h2>
-            <form class="registration-form">
-                <div class="form-group">
-                    <label for="username">Username</label>
-                    <input type="text" id="username" name="username" required>
-                </div>
-                <div class="form-group">
-                    <label for="password">Password</label>
-                    <input type="password" id="password" name="password" required>
-                </div>
-                <button type="submit" class="register-button">Register</button>
-            </form>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Ashish Dwivedi</a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-    </div>
+    </header>
+
+    <main class="main-content">
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Ashish Dwivedi</span></h1>
+                <p class="tagline">Passionate Software Developer & Creator</p>
+                <p class="hero-desc">I build elegant, high-performance web applications and solve complex problems with modern technologies.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Hello! I am Ashish Dwivedi, a dedicated developer with a strong foundation in software engineering, web development, and interactive digital experiences. I enjoy turning complex problems into simple, beautiful, and intuitive designs.</p>
+                        <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or refining my technical skill set to stay at the cutting edge of the industry.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h3>1+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>10+</h3>
+                            <p>Completed Projects</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Frontend Development</h3>
+                        <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-server"></i>
+                        <h3>Backend & APIs</h3>
+                        <p>Node.js, Python, RESTful Services</p>
+                    </div>
+                    <div class="skill-card">
+                        <i class="fa-solid fa-tools"></i>
+                        <h3>Tools & Workflow</h3>
+                        <p>Git, GitHub, VS Code, Command Line</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Personal Portfolio Website</h3>
+                            <p>A professional, responsive portfolio showcasing personal projects, skills, and interactive contact forms.</p>
+                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Task Management Dashboard</h3>
+                            <p>A clean web utility to organize daily tasks, prioritize work items, and track productivity metrics.</p>
+                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Weather & Info App</h3>
+                            <p>An application fetching real-time weather details with intuitive visual indicators and forecasts.</p>
+                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Get in Touch & Registration</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p class="custom-message">I am Ashish Dwivedi. Reach out for collaborations or inquiries!</p>
+                        <p>If you have any questions, project ideas, or feedback, feel free to drop an email or register below.</p>
+                        <a href="mailto:contact@ashishdwivedi.dev" class="email-button"><i class="fa-solid fa-envelope"></i> Send Email</a>
+                    </div>
+
+                    <div class="registration-section">
+                        <h3>Create an Account</h3>
+                        <form class="registration-form">
+                            <div class="form-group">
+                                <label for="username">Username</label>
+                                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                            </div>
+                            <button type="submit" class="register-button">Register Now</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ashish Dwivedi. All rights reserved.</p>
+    </footer>
 </body>
 </html>
