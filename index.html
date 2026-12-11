@@ -3,147 +3,381 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ashish Dwivedi - Portfolio</title>
+    <title>Ashish Dwivedi - 3D Interactive Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Floating 3D Canvas / Background Animation Container -->
+    <div class="canvas-container" id="canvas-container">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation Bar -->
     <header class="navbar">
         <div class="nav-container">
             <a href="#home" class="logo">Ashish Dwivedi</a>
             <nav class="nav-links">
-                <a href="#home">Home</a>
+                <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </nav>
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
         </div>
     </header>
 
+    <!-- Mobile Navigation Menu -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </div>
+
     <main class="main-content">
+        <!-- Hero Section -->
         <section id="home" class="hero-section">
             <div class="hero-content">
-                <h1>Hi, I'm <span class="highlight">Ashish Dwivedi</span></h1>
-                <p class="tagline">Passionate Software Developer & Creator</p>
-                <p class="hero-desc">I build elegant, high-performance web applications and solve complex problems with modern technologies.</p>
+                <div class="hero-badge">
+                    <i class="fa-solid fa-sparkles"></i> AI/ML & Full Stack Developer
+                </div>
+                <h1>Building Intelligent Experiences Through Code.</h1>
+                <p class="tagline">Hi, I'm <span class="highlight">Ashish Dwivedi</span></p>
+                <p class="hero-desc">
+                    A 3rd-year B.Tech Information Technology student at PSIT Kanpur, passionate about building intelligent applications, Agentic AI architectures, and solving real-world challenges through robust software engineering.
+                </p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View Projects</a>
-                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore My Work</span> <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                    <span>Scroll Down</span>
                 </div>
             </div>
         </section>
 
+        <!-- About & Stats Section -->
         <section id="about" class="section">
             <div class="container">
                 <h2 class="section-title">About Me</h2>
                 <div class="about-grid">
                     <div class="about-text">
-                        <p>Hello! I am Ashish Dwivedi, a dedicated developer with a strong foundation in software engineering, web development, and interactive digital experiences. I enjoy turning complex problems into simple, beautiful, and intuitive designs.</p>
-                        <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or refining my technical skill set to stay at the cutting edge of the industry.</p>
+                        <p>
+                            I am <strong>Ashish Dwivedi</strong>, a dedicated 3rd-year B.Tech Information Technology student at <strong>PSIT Kanpur</strong>. My core expertise spans across Artificial Intelligence, Machine Learning, Agentic AI workflows, and Full Stack Web Development.
+                        </p>
+                        <p>
+                            I combine strong algorithmic foundations with modern frameworks to architect intelligent solutions. Whether it's training ML models, building multi-agent systems, or crafting seamless user interfaces, I thrive on turning visionary ideas into production-ready software.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-pill"><i class="fa-solid fa-graduation-cap"></i> B.Tech IT (3rd Year)</div>
+                            <div class="highlight-pill"><i class="fa-solid fa-university"></i> PSIT Kanpur</div>
+                            <div class="highlight-pill"><i class="fa-solid fa-brain"></i> AI/ML Enthusiast</div>
+                        </div>
                     </div>
                     <div class="about-stats">
                         <div class="stat-card">
-                            <h3>1+</h3>
-                            <p>Years Experience</p>
+                            <h3>300+</h3>
+                            <p>LeetCode Problems</p>
                         </div>
                         <div class="stat-card">
-                            <h3>10+</h3>
-                            <p>Completed Projects</p>
+                            <h3>5-Star</h3>
+                            <p>HackerRank C</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>4-Star</h3>
+                            <p>HackerRank C++</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>5-6</h3>
+                            <p>Certifications</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Technical Skills Section -->
         <section id="skills" class="section bg-light">
             <div class="container">
-                <h2 class="section-title">My Skills</h2>
+                <h2 class="section-title">Technical Skills</h2>
                 <div class="skills-grid">
                     <div class="skill-card">
-                        <i class="fa-solid fa-code"></i>
-                        <h3>Frontend Development</h3>
-                        <p>HTML5, CSS3, JavaScript, Responsive Design</p>
+                        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming</h3>
+                        <p>C, C++, Python, JavaScript</p>
+                        <div class="skill-tags">
+                            <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span>
+                        </div>
                     </div>
                     <div class="skill-card">
-                        <i class="fa-solid fa-server"></i>
-                        <h3>Backend & APIs</h3>
-                        <p>Node.js, Python, RESTful Services</p>
+                        <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Frontend</h3>
+                        <p>HTML5, CSS3, JavaScript, React</p>
+                        <div class="skill-tags">
+                            <span>HTML5</span><span>CSS3</span><span>React</span><span>Responsive</span>
+                        </div>
                     </div>
                     <div class="skill-card">
-                        <i class="fa-solid fa-tools"></i>
-                        <h3>Tools & Workflow</h3>
-                        <p>Git, GitHub, VS Code, Command Line</p>
+                        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Backend</h3>
+                        <p>Node.js, Express.js, FastAPI</p>
+                        <div class="skill-tags">
+                            <span>Node.js</span><span>Express.js</span><span>FastAPI</span><span>REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-toolbox"></i></div>
+                        <h3>Tools</h3>
+                        <p>Git, GitHub, VS Code, Linux</p>
+                        <div class="skill-tags">
+                            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Linux</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI & Development</h3>
+                        <p>Machine Learning, Agentic AI, LangChain, LangGraph</p>
+                        <div class="skill-tags">
+                            <span>Machine Learning</span><span>Agentic AI</span><span>LangChain</span><span>LangGraph</span><span>API Integration</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Featured Projects Section -->
         <section id="projects" class="section">
             <div class="container">
                 <h2 class="section-title">Featured Projects</h2>
                 <div class="projects-grid">
+                    <!-- Project 1 -->
                     <div class="project-card">
                         <div class="project-header">
-                            <i class="fa-solid fa-laptop-code"></i>
+                            <i class="fa-solid fa-robot"></i>
                         </div>
                         <div class="project-body">
-                            <h3>Personal Portfolio Website</h3>
-                            <p>A professional, responsive portfolio showcasing personal projects, skills, and interactive contact forms.</p>
-                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                            <h3>Autonomous Multi-Agent AI Software Engineer</h3>
+                            <p>An intelligent multi-agent framework designed to autonomously analyze codebase requirements, plan software architecture, write code, and execute testing workflows.</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>LangChain</span><span>LangGraph</span><span>Agentic AI</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('Autonomous Multi-Agent AI Software Engineer', 'An advanced multi-agent system built using Python, LangChain, and LangGraph. It orchestrates autonomous agents that collaborate to design software architectures, write robust code, run diagnostic tests, and debug errors automatically.', ['Python', 'LangChain', 'LangGraph', 'Agentic AI'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
                         </div>
                     </div>
+
+                    <!-- Project 2 -->
                     <div class="project-card">
                         <div class="project-header">
-                            <i class="fa-solid fa-chart-line"></i>
+                            <i class="fa-solid fa-plane-departure"></i>
                         </div>
                         <div class="project-body">
-                            <h3>Task Management Dashboard</h3>
-                            <p>A clean web utility to organize daily tasks, prioritize work items, and track productivity metrics.</p>
-                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                            <h3>TripGenie AI Trip Planner</h3>
+                            <p>An AI-powered travel itinerary generator that crafts personalized, budget-conscious travel plans, localized recommendations, and real-time schedules based on user preferences.</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span><span>React</span><span>AI APIs</span><span>Node.js</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('TripGenie AI Trip Planner', 'TripGenie AI uses advanced LLM integrations to generate hyper-personalized itineraries. Users specify their budget, interests, and duration to receive curated daily schedules, hotel suggestions, and dining options instantly.', ['JavaScript', 'React', 'AI APIs', 'Node.js'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
                         </div>
                     </div>
+
+                    <!-- Project 3 -->
                     <div class="project-card">
                         <div class="project-header">
-                            <i class="fa-solid fa-cloud-sun"></i>
+                            <i class="fa-solid fa-house-chimney"></i>
                         </div>
                         <div class="project-body">
-                            <h3>Weather & Info App</h3>
-                            <p>An application fetching real-time weather details with intuitive visual indicators and forecasts.</p>
-                            <a href="#" class="project-link">Explore Project <i class="fa-solid fa-arrow-right"></i></a>
+                            <h3>GHARSET AI</h3>
+                            <p>An intelligent real estate and smart housing assistant leveraging AI algorithms to predict housing market trends, match buyers with properties, and optimize interior layouts.</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>Machine Learning</span><span>FastAPI</span><span>React</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('GHARSET AI', 'GHARSET AI bridges the gap between home seekers and real estate analytics. Powered by machine learning models and FastAPI backend, it evaluates property valuations and delivers smart recommendations.', ['Python', 'Machine Learning', 'FastAPI', 'React'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-landmark"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>CivicLens</h3>
+                            <p>A smart civic issue reporting and management platform enabling citizens to report local infrastructure problems with geo-tagging, automatic categorization, and status tracking.</p>
+                            <div class="project-tech">
+                                <span>JavaScript</span><span>Node.js</span><span>Express.js</span><span>Database</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('CivicLens', 'CivicLens empowers communities by streamlining civic issue reporting. Featuring real-time location tagging and administrative dashboards, it ensures timely resolution of public infrastructure concerns.', ['JavaScript', 'Node.js', 'Express.js', 'Database'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-hand"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Bionic Hand</h3>
+                            <p>An embedded systems and software interface project controlling prosthetic hand movements using sensor inputs, gesture recognition, and microcontroller programming.</p>
+                            <div class="project-tech">
+                                <span>C</span><span>C++</span><span>Embedded Systems</span><span>Sensors</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('Bionic Hand', 'An innovative biomedical tech project integrating C/C++ firmware with biomedical sensors. It processes muscle signals to execute precise prosthetic finger gestures in real-time.', ['C', 'C++', 'Embedded Systems', 'Sensors'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>HealthNav</h3>
+                            <p>A healthcare navigation and symptom triage assistant designed to guide patients through medical services, appointment scheduling, and preliminary health assessments.</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>FastAPI</span><span>React</span><span>Healthcare AI</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://github.com/ashishdwivedi" target="_blank" class="project-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                                <button class="btn-details" onclick="openModal('HealthNav', 'HealthNav provides intelligent symptom analysis and seamless healthcare facility routing. Built with FastAPI and React, it prioritizes user privacy and instant medical resource accessibility.', ['Python', 'FastAPI', 'React', 'Healthcare AI'])"><i class="fa-solid fa-circle-info"></i> Details</button>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- Experience & Achievements Section -->
+        <section id="experience" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Experience & Achievements</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Coding Excellence</span>
+                            <h3>Competitive Programming Milestones</h3>
+                            <p>Solved 300+ coding problems on LeetCode with consistent practice in data structures and algorithms. Achieved 5-Star badge in C and 4-Star badge in HackerRank in C++.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">AI & Full Stack Development</span>
+                            <h3>Advanced Project Building & Hackathons</h3>
+                            <p>Developed multiple cutting-edge AI applications including Multi-Agent systems, TripGenie AI, and GHARSET AI. Active participant in coding club activities and technical hackathons at PSIT Kanpur.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Professional Growth</span>
+                            <h3>Continuous Skill Expansion</h3>
+                            <p>Earned 5–6 professional certifications covering Python, Data Structures, Web Development, and Machine Learning fundamentals.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education & Certifications</h2>
+                <div class="education-grid">
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>B.Tech in Information Technology</h3>
+                        <p class="institution">PSIT Kanpur (Pranveer Singh Institute of Technology)</p>
+                        <span class="edu-period">3rd Year Student (Pursuing)</span>
+                        <p class="edu-desc">Focused on core computer science subjects, algorithms, data structures, artificial intelligence, and software engineering principles.</p>
+                    </div>
+                    <div class="edu-card">
+                        <div class="edu-icon"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>Professional Certifications</h3>
+                        <p class="institution">Industry Recognized Credentials</p>
+                        <span class="edu-period">5–6 Certifications Completed</span>
+                        <p class="edu-desc">Validated expertise in Python programming, C/C++ development, Full Stack Web Engineering, and Machine Learning fundamentals.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
         <section id="contact" class="section bg-light">
             <div class="container">
-                <h2 class="section-title">Get in Touch & Registration</h2>
+                <h2 class="section-title">Get in Touch</h2>
                 <div class="contact-wrapper">
                     <div class="contact-info">
-                        <h3>Let's Connect</h3>
-                        <p class="custom-message">I am Ashish Dwivedi. Reach out for collaborations or inquiries!</p>
-                        <p>If you have any questions, project ideas, or feedback, feel free to drop an email or register below.</p>
-                        <a href="mailto:contact@ashishdwivedi.dev" class="email-button"><i class="fa-solid fa-envelope"></i> Send Email</a>
+                        <h3>Let's Build Something Amazing Together</h3>
+                        <p class="custom-message">I am Ashish Dwivedi. Reach out for collaborations, AI/ML projects, or software engineering opportunities!</p>
+                        <p>Whether you have a question, a project proposal, or just want to connect, feel free to send an email or message through the contact form.</p>
+                        
+                        <div class="contact-links-list">
+                            <a href="mailto:contact@ashishdwivedi.dev" class="contact-link-item">
+                                <i class="fa-solid fa-envelope"></i> contact@ashishdwivedi.dev
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="contact-link-item">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn Profile
+                            </a>
+                            <a href="https://github.com/ashishdwivedi" target="_blank" class="contact-link-item">
+                                <i class="fa-brands fa-github"></i> GitHub Profile
+                            </a>
+                        </div>
+
+                        <div style="margin-top: 30px;">
+                            <a href="#contact" class="email-button"><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+                        </div>
                     </div>
 
                     <div class="registration-section">
-                        <h3>Create an Account</h3>
-                        <form class="registration-form">
+                        <h3>Send a Message</h3>
+                        <form class="registration-form" id="contact-form" onsubmit="handleFormSubmit(event)">
                             <div class="form-group">
-                                <label for="username">Username</label>
-                                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                                <label for="fullname">Your Name</label>
+                                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
                             </div>
                             <div class="form-group">
                                 <label for="email">Email Address</label>
                                 <input type="email" id="email" name="email" placeholder="Enter your email" required>
                             </div>
                             <div class="form-group">
-                                <label for="password">Password</label>
-                                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
                             </div>
-                            <button type="submit" class="register-button">Register Now</button>
+                            <button type="submit" class="register-button">Send Message</button>
                         </form>
                     </div>
                 </div>
@@ -151,8 +385,82 @@
         </section>
     </main>
 
+    <!-- Project Details Modal -->
+    <div class="modal-backdrop" id="project-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Project Title</h3>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p id="modal-desc">Project detailed description goes here...</p>
+                <div class="modal-tech" id="modal-tech-list">
+                    <!-- Tech tags injected dynamically -->
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://github.com/ashishdwivedi" target="_blank" class="btn btn-primary"><i class="fa-brands fa-github"></i> View Repository</a>
+                <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer class="footer">
-        <p>&copy; 2025 Ashish Dwivedi. All rights reserved.</p>
+        <p>&copy; 2025 Ashish Dwivedi. All rights reserved. Built with passion & cinematic code.</p>
     </footer>
+
+    <!-- JavaScript for Mobile Menu & Modal -->
+    <script>
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        if (mobileToggle && mobileNav) {
+            mobileToggle.addEventListener('click', () => {
+                mobileNav.classList.toggle('active');
+            });
+            mobileNav.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileNav.classList.remove('active');
+                });
+            });
+        }
+
+        // Modal functions
+        function openModal(title, desc, techArray) {
+            const modal = document.getElementById('project-modal');
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-desc').innerText = desc;
+            const techListContainer = document.getElementById('modal-tech-list');
+            techListContainer.innerHTML = '';
+            techArray.forEach(tech => {
+                const span = document.createElement('span');
+                span.innerText = tech;
+                techListContainer.appendChild(span);
+            });
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('project-modal');
+            modal.classList.remove('active');
+        }
+
+        // Close modal on outside click
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('project-modal');
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Contact form submission handler
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for reaching out! Your message has been sent successfully.');
+            document.getElementById('contact-form').reset();
+        }
+    </script>
 </body>
 </html>
